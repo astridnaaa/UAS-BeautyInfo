@@ -11,9 +11,7 @@
 
 ## 2. Deskripsi Aplikasi
 
-BeautyInfo merupakan aplikasi mobile berbasis Android yang menyediakan informasi mengenai produk makeup. Aplikasi ini dibuat untuk membantu pengguna menyimpan, melihat, menambahkan, mengubah, dan menghapus informasi produk makeup.
-
-Informasi produk yang dapat dikelola meliputi nama produk, brand, kategori, harga, shade, finish, dan deskripsi.
+BeautyInfo merupakan aplikasi mobile berbasis Android yang menyediakan informasi mengenai produk makeup. Aplikasi ini dibuat untuk membantu pengguna menyimpan, melihat, menambahkan, mengubah, dan menghapus informasi produk makeup. Informasi produk yang dapat dikelola meliputi nama produk, brand, kategori, harga, shade, finish, dan deskripsi.
 
 ## 3. Latar Belakang
 

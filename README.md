@@ -95,5 +95,5 @@ Database menggunakan SQLite sehingga penyimpanan data dilakukan secara lokal pad
 
 ## 11. Tampilan Aplikasi
 
-Dokumentasi screenshot aplikasi dapat dilihat pada folder `screenshots`.
+Dokumentasi screenshot aplikasi dapat dilihat pada folder screenshots.
 

@@ -2,11 +2,11 @@
 
 ## 1. Identitas
 
-- **Nama:** [Nama Lengkap]
-- **NIM:** [Nomor Induk Mahasiswa]
-- **Kelas:** [Kelas]
-- **Program Studi:** [Program Studi]
-- **Mata Kuliah:** [Nama Mata Kuliah]
+- **Nama:** Astrid Nabila
+- **NIM:** 2305101009
+- **Kelas:** 7B
+- **Program Studi:** Teknik Informatika
+- **Mata Kuliah:** Pemrograman Mobil
 - **Tahun Akademik:** 2026/2027
 
 ## 2. Deskripsi Aplikasi

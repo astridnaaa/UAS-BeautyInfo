@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna Utama -->
+    <color name="pink_primary">#D98BA7</color>
+    <color name="pink_dark">#8F3F62</color>
+    <color name="pink_light">#F8E8EE</color>
+
+    <!-- Warna Background -->
+    <color name="beige">#F5EFE6</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Warna Tulisan -->
+    <color name="text_dark">#3B2933</color>
+    <color name="text_gray">#66515D</color>
+</resources>

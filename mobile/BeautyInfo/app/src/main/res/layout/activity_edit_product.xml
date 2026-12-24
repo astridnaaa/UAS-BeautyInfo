@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/beige"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Judul Halaman -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Produk Makeup 💗"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark" />
+
+        <!-- Deskripsi -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Ubah informasi produk makeup yang ingin diperbarui."
+            android:textColor="@color/text_gray"
+            android:textSize="14sp" />
+
+        <!-- Nama Produk -->
+        <EditText
+            android:id="@+id/etEditNama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"
+            android:hint="Nama Produk"
+            android:textColor="#493943"
+            android:textColorHint="#887C82"
+            android:backgroundTint="#D98BA7"
+            android:padding="12dp" />
+
+        <!-- Brand -->
+        <EditText
+            android:id="@+id/etEditBrand"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:hint="Brand"
+            android:textColor="#493943"
+            android:textColorHint="#887C82"
+            android:backgroundTint="#D98BA7"
+            android:padding="12dp" />
+
+        <!-- Kategori -->
+        <EditText
+            android:id="@+id/etEditKategori"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:hint="Kategori"
+            android:textColor="#493943"
+            android:textColorHint="#887C82"
+            android:backgroundTint="#D98BA7"
+            android:padding="12dp" />
+
+        <!-- Harga -->
+        <EditText
+            android:id="@+id/etEditHarga"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:hint="Harga Produk"
+            android:inputType="number"
+            android:textColor="#493943"
+            android:textColorHint="#887C82"
+            android:backgroundTint="#D98BA7"
+            android:padding="12dp" />
+
+        <!-- Shade -->
+        <EditText
+            android:id="@+id/etEditShade"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:hint="Shade"
+            android:textColor="#493943"
+            android:textColorHint="#887C82"
+            android:backgroundTint="#D98BA7"
+            android:padding="12dp" />
+
+        <!-- Finish -->
+        <EditText
+            android:id="@+id/etEditFinish"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:hint="Finish (Matte, Dewy, dll.)"
+            android:textColor="#493943"
+            android:textColorHint="#887C82"
+            android:backgroundTint="#D98BA7"
+            android:padding="12dp" />
+
+        <!-- Deskripsi -->
+        <EditText
+            android:id="@+id/etEditDeskripsi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Deskripsi Produk"
+            android:minLines="3"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:textColor="#493943"
+            android:textColorHint="#887C82"
+            android:backgroundTint="#D98BA7"
+            android:padding="12dp" />
+
+        <!-- Tombol Simpan Perubahan -->
+        <Button
+            android:id="@+id/btnUpdate"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="16dp"
+            android:text="Simpan Perubahan"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/pink_primary" />
+
+        <!-- Tombol Hapus Produk -->
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="16dp"
+            android:text="Hapus Produk"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/pink_dark" />
+
+    </LinearLayout>
+
+</ScrollView>
